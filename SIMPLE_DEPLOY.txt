@@ -1,0 +1,30 @@
+DEPLOY TO GITHUB PAGES - 3 SIMPLE STEPS
+=========================================
+
+STEP 1: Create New Repository
+------------------------------
+Go to: https://github.com/new
+Name: cjichihoharvard.github.io
+Make it Public
+Click "Create repository"
+
+
+STEP 2: Push Your Files
+-----------------------
+In Replit Shell, run:
+
+git remote add pages https://github.com/cjichihoharvard/cjichihoharvard.github.io.git
+git add .
+git commit -m "Deploy portfolio"
+git push pages main
+
+
+STEP 3: Enable GitHub Pages
+---------------------------
+Go to repository Settings → Pages
+Source: Deploy from a branch
+Branch: main
+Folder: / (root)
+Click Save
+
+DONE! Visit https://cjichihoharvard.github.io/ in 2 minutes
